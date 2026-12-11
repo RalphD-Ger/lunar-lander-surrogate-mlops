@@ -1,0 +1,28 @@
+# Python Cache & Build
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+notebooks/models/
+
+# IDE & Editor
+.vscode/
+.idea/
+
+# OS (Windows / macOS)
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Temporary Logs & Caches
+*.log
+.env
