@@ -10,6 +10,8 @@ English | [Deutsch](README.de.md)
 
 > **Project Context:** This project originally started as a university coursework assignment (*Data Science with Reinforcement Learning*). To ensure reproducibility and maintainability, the original Jupyter Notebook was refactored and modularized into reusable Python modules (`src/`) covering RL evaluation, feature engineering, surrogate modeling, and data-drift monitoring.
 
+![LunarLander-v3 PPO Agent Landing](assets/lunar_lander_demo.gif)
+
 ## Overview & Objective
 Reinforcement Learning (RL) environments are computationally expensive to simulate at scale. This project walks through an end-to-end machine learning workflow, from analyzing a trained RL agent's behavior to approximating the environment dynamics with a lightweight neural surrogate model, downsampling the training data by 90%, and monitoring distribution shifts:
 
@@ -40,6 +42,7 @@ lunar-lander-surrogate-mlops/
 ├── README.de.md
 ├── requirements.txt
 ├── assets/
+│   ├── lunar_lander_demo.gif
 │   └── nannyml_drift_overview.png   # NannyML univariate drift plot
 ├── models/
 │   └── PPO-LunarLander.zip          # Pre-trained PPO agent

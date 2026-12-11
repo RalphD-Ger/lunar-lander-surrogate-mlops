@@ -10,6 +10,8 @@
 
 > **Projekt-Kontext:** Dieses Projekt entstand ursprünglich als Hausarbeit im Rahmen eines Universitätskurses (*Data Science mit Reinforcement Learning*). Um die Reproduzierbarkeit und Wartbarkeit zu gewährleisten, wurde das ursprüngliche Jupyter-Notebook überarbeitet und in wiederverwendbare Python-Module (`src/`) modularisiert, die die Bereiche RL-Auswertung, Feature-Engineering, Surrogatmodellierung und Überwachung von Datenverschiebungen abdecken.
 
+![LunarLander-v3 PPO Agent Landing](assets/lunar_lander_demo.gif)
+
 ## Überblick & Zielsetzung
 Reinforcement-Learning-Umgebungen (RL) sind im großen Maßstab rechenintensiv zu simulieren. Dieses Projekt führt durch einen durchgängigen Workflow des maschinellen Lernens, von der Analyse des Verhaltens eines trainierten RL-Agenten über die Annäherung an die Umgebungsdynamik mit einem schlanken neuronalen Ersatzmodel, bis hin zur Reduzierung der Trainingsdaten um 90 % und der Überwachung von Verteilungsverschiebungen:
 
@@ -40,6 +42,7 @@ lunar-lander-surrogate-mlops/
 ├── README.de.md
 ├── requirements.txt
 ├── assets/
+│   ├── lunar_lander_demo.gif
 │   └── nannyml_drift_overview.png   # NannyML-Drift-Visualisierung
 ├── models/
 │   └── PPO-LunarLander.zip          # Vortrainierter PPO-Agent
