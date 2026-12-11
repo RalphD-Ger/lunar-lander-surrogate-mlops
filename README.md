@@ -11,7 +11,7 @@ English | [Deutsch](README.de.md)
 > **Project Context:** This project originally started as a university coursework assignment (*Data Science with Reinforcement Learning*). To ensure reproducibility and maintainability, the original Jupyter Notebook was refactored and modularized into reusable Python modules (`src/`) covering RL evaluation, feature engineering, surrogate modeling, and data-drift monitoring.
 
 ## Overview & Objective
-Reinforcement Learning (RL) environments are computationally expensive to simulate at scale. This project walks through an end-to-end machine learning workflow—from analyzing a trained RL agent's behavior to approximating the environment dynamics with a lightweight neural surrogate model, downsampling the training data by 90%, and monitoring distribution shifts:
+Reinforcement Learning (RL) environments are computationally expensive to simulate at scale. This project walks through an end-to-end machine learning workflow, from analyzing a trained RL agent's behavior to approximating the environment dynamics with a lightweight neural surrogate model, downsampling the training data by 90%, and monitoring distribution shifts:
 
 1. **RL Baseline & Feature Engineering:** Load or train a PPO agent on `LunarLander-v3`, engineer a custom fuel-consumption feature, and evaluate correlation stability across repeated rollouts.
 2. **PyTorch Surrogate Model:** Build a feedforward neural network (`SurrogateNet`) to predict next-state transitions from 150,000 simulated steps, including early stopping and optional hyperparameter tuning via `skorch` + `RandomizedSearchCV`.
